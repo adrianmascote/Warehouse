@@ -74,8 +74,7 @@ router guards (UI)                              app/authorization/ (RBAC)    ite
 
 ## Related artifacts
 
-- ADRs: [ADR-0002 — Role-based security and data isolation](./0002-security-architecture.md), [ADR-0003 — MySQL relational database](./0003-mysql-relational-database.md), [ADR-0004 — Vue 3 as the frontend framework](./0004-vue-frontend-framework.md), [ADR-0006 — Node.js and Express as the API runtime](./0006-node-express-api.md), [ADR-0007 — REST and flat JSON](./0007-rest-json-api.md)
-- C4 diagrams: [docs/arch_diagrams/](../arch_diagrams/README.md) (context, container, component)
-- Feature specs: [Feature 1 — User Authentication](../../features/feature-1-user-auth.md) (identity foundation); Features 2–3 (list/todo isolation)
-- Cursor rules: [auth-patterns.mdc](../../.cursor/rules/auth-patterns.mdc), [security.mdc](../../.cursor/rules/security.mdc), [frontend-services.mdc](../../.cursor/rules/frontend-services.mdc), [project-structure.mdc](../../.cursor/rules/project-structure.mdc)
-- Reference: [api.md](../../features/reference/api.md), [data-model.md](../../features/reference/data-model.md)
+- ADRs: [ADR-0002 — Role-based security and data isolation](./0002-security-architecture.md), [ADR-0003 — MySQL relational database and soft-delete strategy](./0003-mysql-relational-database.md)
+- C4 diagrams: [docs/arch_diagrams/](../arch_diagrams/) (context, container, component)
+- Feature specs: [Feature 13 — RF Scanner Login](../../features/feature-13-scanner-login.md), [Feature 20 — Web Portal Login](../../features/feature-20-web-login.md)
+- NFRs: [docs/nfr.md](../nfr.md)
